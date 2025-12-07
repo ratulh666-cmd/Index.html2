@@ -1,0 +1,8 @@
+Drag-and-drop this folder (for-tahmina-site.zip) onto Netlify Drop:
+1. Go to https://app.netlify.com/drop
+2. Drag the unzipped folder contents (or upload the ZIP) to the page.
+3. Netlify will deploy and give you a shareable URL.
+
+Notes:
+- The page uses an external audio file hosted on pixabay; no additional assets required.
+- If you want a custom domain or HTTPS, configure it in your Netlify dashboard.
